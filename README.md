@@ -13,4 +13,4 @@
 3. Start an emulator or connect a phone.
 4. Click Run.
 
-Team motto: No pain No Gain
+Team motto: Build it right, ship it together.
