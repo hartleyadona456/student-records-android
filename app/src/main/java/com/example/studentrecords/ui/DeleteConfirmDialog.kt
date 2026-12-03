@@ -1,5 +1,7 @@
 package com.example.studentrecords.ui
 
+import androidx.compose.ui.tooling.preview.Preview
+import com.example.studentrecords.ui.theme.StudentRecordsTheme
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -35,4 +37,16 @@ fun DeleteConfirmDialog(
             }
         }
     )
+}
+
+@Preview(showBackground = true)
+@Composable
+private fun DeleteConfirmDialogPreview() {
+    StudentRecordsTheme {
+        DeleteConfirmDialog(
+            studentName = "Juan Dela Cruz",
+            onConfirm = {},
+            onDismiss = {}
+        )
+    }
 }
