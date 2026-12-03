@@ -13,4 +13,4 @@
 3. Start an emulator or connect a phone.
 4. Click Run.
 
-Team motto: TBD
+Team motto: TBD 
