@@ -16,6 +16,7 @@ fun StudentListScreen(
     onStudentClick: (Int) -> Unit
 ) {
     val students by viewModel.students.collectAsState()
+    val searchText by viewModel.searchText.collectAsState()
 
     Scaffold(
         topBar = { TopAppBar(title = { Text("Student Records") }) },
@@ -26,6 +27,15 @@ fun StudentListScreen(
         }
     ) { padding ->
         Column(Modifier.padding(padding).padding(horizontal = 16.dp)) {
+            OutlinedTextField(
+                value = searchText,
+                onValueChange = { viewModel.searchText.value = it },
+                label = { Text("Search name or course") },
+                singleLine = true,
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(Modifier.height(8.dp))
+
             if (students.isEmpty()) {
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Text("No records yet")
